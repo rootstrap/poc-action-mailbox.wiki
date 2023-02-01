@@ -1,7 +1,7 @@
 Welcome to the poc-action-mailbox wiki! This project is to learn how to manage `inbound` emails in Ruby on Rails. In other words, how we can manage the e-mail accounts and their (incoming) addresses in each of them.
 
 To develop this POC, I defined certain requirements that which are the following: 
-* [# 1 Ticket address ](https://github.com/orgs/rootstrap/projects/15/views/1?pane=issue&itemId=18689149)
+* [Ticket address ](https://github.com/orgs/rootstrap/projects/15/views/1?pane=issue&itemId=18689149)
 * [Comments](https://github.com/orgs/rootstrap/projects/15/views/1?pane=issue&itemId=18689860)
 
 First, you can walk through this repo checking each PR that I made. 
