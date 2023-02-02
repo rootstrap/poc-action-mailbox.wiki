@@ -11,3 +11,5 @@ First, you can walk through this repo checking each PR that I made.
 * [Comment](https://github.com/rootstrap/poc-action-mailbox/pull/7)
 
 As you see, Action Mailbox is a great RoR feature that you can implement in a simple way. You must know regex but for that, you can check [here](https://rubular.com/)
+
+If you are thinking to use Sengrid, check [this page](https://github.com/rootstrap/poc-action-mailbox/wiki/Setup-Sengrid-for-inbound-emails)
